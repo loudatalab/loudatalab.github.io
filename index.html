@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Lou DataLab: portfolio de análisis de datos aplicados al fútbol">
 <title>Lou DataLab | Football & Data</title>
-<link rel="icon" type="image/png" href="assets/logo.png"><link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" href="assets/icons/logo.png"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="index.html#inicio" aria-label="Lou DataLab, inicio"><img src="assets/logo.png" alt="Logo de Lou DataLab"><span>Lou <strong>DataLab</strong></span></a>
+  <a class="brand" href="index.html#inicio" aria-label="Lou DataLab, inicio"><img src="assets/icons/logo.png" alt="Logo de Lou DataLab"><span>Lou <strong>DataLab</strong></span></a>
   <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menú</button>
   <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
     <a class="nav-link active" href="#inicio">Inicio</a><a class="nav-link" href="#proyectos">Proyectos</a><a class="nav-link" href="#contacto">Contacto</a>
@@ -27,8 +27,32 @@
   <div class="hero-art" aria-label="Imagen campo visual branding">
     <div class="art-label"><span>LOU DATALAB</span><span>Los datos también juegan.</span></div>
     <div class="pitch"><i class="mid"></i><i class="circle"></i><i class="box left"></i><i class="box right"></i>
-      <svg viewBox="0 0 500 300" aria-hidden="true"><path d="M80 235 L250 178 L425 60 M155 90 L315 45 L398 148"/></svg>
-      <i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><i class="dot d4"></i><i class="dot d5"></i><i class="dot d6"></i>
+      <svg viewBox="0 0 500 300" role="img" aria-label="Red de pases entre las posiciones de un equipo de fútbol">
+        <g class="pass-lines">
+          <path d="M35 150L135 78 205 136 270 101 325 64 350 145 315 216 280 195 205 136 150 220 35 150"/>
+          <path d="M35 150L155 108 205 136 150 220 280 195 325 64 270 101 350 145 315 216 285 255"/>
+          <path d="M135 78L155 108 270 101 280 195 285 255 315 216 350 145 205 136 325 64"/>
+          <path d="M35 150L270 101 315 216 150 220 325 64 155 108 350 145 285 255 205 136"/>
+        </g>
+        <g class="key-passes">
+          <path d="M135 78L205 136 270 101 325 64"/>
+          <path d="M205 136L280 195 315 216 285 255"/>
+          <path d="M150 220L205 136 350 145"/>
+        </g>
+        <g class="players">
+          <circle cx="35" cy="150" r="13"/><text x="35" y="150">GK</text>
+          <circle cx="135" cy="78" r="13"/><text x="135" y="78">LB</text>
+          <circle cx="155" cy="108" r="13"/><text x="155" y="108">LCB</text>
+          <circle cx="150" cy="220" r="13"/><text x="150" y="220">RCB</text>
+          <circle cx="205" cy="136" r="15"/><text x="205" y="136">CDM</text>
+          <circle cx="270" cy="101" r="14"/><text x="270" y="101">LCM</text>
+          <circle cx="280" cy="195" r="14"/><text x="280" y="195">RCM</text>
+          <circle cx="325" cy="64" r="13"/><text x="325" y="64">LW</text>
+          <circle cx="350" cy="145" r="13"/><text x="350" y="145">ST</text>
+          <circle cx="315" cy="216" r="13"/><text x="315" y="216">RW</text>
+          <circle cx="285" cy="255" r="13"/><text x="285" y="255">RB</text>
+        </g>
+      </svg>
     </div>
     <div class="art-label art-bottom"><span>OBSERVAR</span><span>ANALIZAR</span><span>ENTENDER</span></div>
     <div class="stamp"><b>LDL.</b><span>DATA MEETS<br>FOOTBALL</span></div>
@@ -49,16 +73,16 @@
   <div><p class="eyebrow">SOBRE MÍ / CONTACTO</p><h2>Datos con contexto.<br><span>Fútbol con evidencia.</span></h2></div>
   <div class="contact-copy"><p>Mi nombre es Ignacio y he creado este espacio para compartir mi evolución y aprendizaje en el mundo del análisis de datos. Aquí subiré mis proyectos de análisis de datos y estadística, principalmente aplicados al fútbol: análisis de partidos, estudios de ligas, rendimiento de jugadores o proyectos de scouting.</p><p>Puedes consultar el código de los proyectos y contactar conmigo a través de estos canales. Encantado de dialogar y compartir opiniones. Si quieres colaborar en algún proyecto, no dudes en enviarme tu propuesta.</p>
     <div class="contact-list">
-      <a href="mailto:igna.lou@gmail.com"><b>@</b><span><small>EMAIL</small><strong>Escríbeme</strong></span><i>↗</i></a>
-      <a href="https://bsky.app/profile/loudatalab.bsky.social" target="_blank" rel="noreferrer"><b>↗</b><span><small>BLUESKY</small><strong>Perfil de Bluesky</strong></span><i>↗</i></a>
-      <a href="https://github.com/loudatalab" target="_blank" rel="noreferrer"><b>⌘</b><span><small>GITHUB</small><strong>Repositorios y código</strong></span><i>↗</i></a>
-      <a href="https://www.linkedin.com/in/ignacio-lou-moles/" target="_blank" rel="noreferrer"><b>in</b><span><small>LINKEDIN</small><strong>Perfil profesional</strong></span><i>↗</i></a>
+      <a href="mailto:igna.lou@gmail.com"><b><img src="assets/icons/mail_1.png" alt=""></b><span><small>EMAIL</small><strong>Escríbeme</strong></span><i>↗</i></a>
+      <a href="https://bsky.app/profile/loudatalab.bsky.social" target="_blank" rel="noreferrer"><b><img src="assets/icons/bsky-app-logo.png" alt=""></b><span><small>BLUESKY</small><strong>Perfil de Bluesky</strong></span><i>↗</i></a>
+      <a href="https://github.com/loudatalab" target="_blank" rel="noreferrer"><b><img src="assets/icons/logotipo-de-github.png" alt=""></b><span><small>GITHUB</small><strong>Repositorios y código</strong></span><i>↗</i></a>
+      <a href="https://www.linkedin.com/in/ignacio-lou-moles/" target="_blank" rel="noreferrer"><b><img src="assets/icons/linkedin%20b%26w.png" alt=""></b><span><small>LINKEDIN</small><strong>Perfil profesional</strong></span><i>↗</i></a>
     </div>
   </div>
 </section>
 </main>
 <footer class="footer">
-  <a class="footer-brand" href="#inicio"><img src="assets/logo.png" alt=""><span>Lou <strong>DataLab</strong></span></a>
+  <a class="footer-brand" href="#inicio"><img src="assets/icons/logo.png" alt=""><span>Lou <strong>DataLab</strong></span></a>
   <p>Portfolio personal de análisis de datos, estadística y fútbol.</p>
   <nav aria-label="Enlaces rápidos"><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a><a href="mailto:igna.lou@gmail.com">Email ↗</a><a href="https://github.com/loudatalab" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
   <small>© <span id="year">2026</span> Lou DataLab</small>
